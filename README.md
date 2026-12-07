@@ -87,6 +87,10 @@ No resources.
 | <a name="output_primary_ip_id"></a> [primary\_ip\_id](#output\_primary\_ip\_id) | ID of the primary IP. |
 <!-- END_TF_DOCS -->
 
+## Maintainers
+
+Maintained by [CloudDrove](https://clouddrove.com/open-source): 200+ open-source Terraform modules for AWS, Azure, GCP, DigitalOcean, Cloudflare and Hetzner Cloud.
+
 ## License
 
 Mozilla Public License 2.0
